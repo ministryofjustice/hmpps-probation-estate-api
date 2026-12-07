@@ -1,6 +1,6 @@
 plugins {
   id("org.owasp.dependencycheck") version "12.2.0"
-  id("uk.gov.justice.hmpps.gradle-spring-boot") version "11.0.15"
+  id("uk.gov.justice.hmpps.gradle-spring-boot") version "11.1.2"
   kotlin("plugin.spring") version "2.3.0"
 }
 
